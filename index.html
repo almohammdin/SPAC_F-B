@@ -357,6 +357,21 @@
   /* ANIMATIONS */
   .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
   .fade-in.visible { opacity: 1; transform: none; }
+
+  /* PRINT STYLES FOR LONGFORM PDF */
+  @media print {
+    * { margin: 0; padding: 0; }
+    body { background: white; color: black; font-size: 13px; line-height: 1.5; }
+    @page { size: A4 210mm 297mm; margin: 0; padding: 0; }
+    html, body { width: 100%; height: auto; page-break-after: avoid; }
+    header { page-break-after: avoid; }
+    .section-header { page-break-after: avoid; }
+    .case-card { page-break-inside: avoid; }
+    .rec-item { page-break-inside: avoid; }
+    .why-card { page-break-inside: avoid; }
+    .inv-card { page-break-inside: avoid; }
+    img { max-width: 100%; height: auto; }
+  }
 </style>
 </head>
 <body>
@@ -399,7 +414,7 @@
     <div class="eyebrow-line"></div>
     <span class="eyebrow-text">السياق</span>
   </div>
-  <h2>قطاع F&B في السعودية يعيش مرحلة مفصلية</h2>
+  <h2>قطاع المطاعم والمقاهي (F&B) في السعودية يعيش مرحلة مفصلية</h2>
   <p>نمو سريع… منافسة أعلى… وتكاليف تشغيل تضغط على الهوامش. في المقابل، بدأت تظهر أدوات مالية جديدة، أبرزها نموذج شركات الاستحواذ ذات الأغراض الخاصة (SPACs).</p>
   <p style="margin-top:12px;">هذا النموذج لا يهم المستثمرين فقط. بل يهم <strong>ملاك المطاعم والمقاهي بشكل مباشر</strong> — خصوصاً لمن يفكر في التوسع، أو الشراكة، أو حتى الخروج الاستراتيجي.</p>
 </div>
